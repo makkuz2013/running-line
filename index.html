@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title>Бегущяя строка</title>
+    </head>
+    <body>
+        <h1>Бегущяя строка на HTML и JavaScript</h1>
+        <canvas id="view"></canvas>
+        <label for="color">Цвет текста</label>
+        <select name="color" id="color">
+            <option value="red">Красный</option>
+            <option value="orange">Оранжевый</option>
+            <option value="yellow">Жёлтый</option>
+            <option value="green">Зелёный</option>
+            <option value="lightblue">Голубой</option>
+            <option value="blue">Синий</option>
+            <option value="purple">Фиолетовый</option>
+            <option value="gray">Серый</option>
+            <option value="white" selected="selected">Белый</option>
+            <option value="black">Чёрный</option>
+        </select>
+        <label for="speed">Скорость</label>
+        <input name="speed" type="number" id="speed" value="3"><br>
+        <input id="inputString">
+        <button onclick="sendButton()">Погнали</button><br>
+        <script src="index.js"></script>
+    </body>
+</html>
